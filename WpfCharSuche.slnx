@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="WpfCharCuche/WpfCharSuche.csproj" />
+  <Project Path="WpfCharSuche.Api/WpfCharSuche.Api.csproj" Id="6d2e1ea2-0eda-4cab-9f34-e78295899d6c" />
+  <Project Path="WpfCharSuche.Web/WpfCharSuche.Web.csproj" Id="c0caca30-7c62-49a8-9130-b0fe4e563d8b" />
+</Solution>

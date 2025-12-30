@@ -1,0 +1,33 @@
+﻿@model WpfCharSuche.Web.Models.SearchRequest
+
+<h2>Textsuche (Web)</h2>
+
+<form method="post">
+    <div>
+        <label>Text:</label><br />
+        <textarea asp-for="Text" rows="5" cols="60"></textarea>
+    </div>
+
+    <div>
+        <label>Wort / Zeichen:</label><br />
+        <input asp-for="Pattern" />
+    </div>
+
+    <div>
+        <input type="checkbox" asp-for="IgnoreCase" />
+        <label>Ignore Case</label>
+    </div>
+
+    <br />
+    <button type="submit">Suchen</button>
+</form>
+
+@if (Model != null)
+{
+    <p><strong>Anzahl:</strong> @Model.Count</p>
+}
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:red">@ViewBag.Error</p>
+}

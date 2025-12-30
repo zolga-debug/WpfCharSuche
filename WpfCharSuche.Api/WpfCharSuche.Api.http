@@ -1,0 +1,6 @@
+@WpfCharSuche.Api_HostAddress = http://localhost:5160
+
+GET {{WpfCharSuche.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
